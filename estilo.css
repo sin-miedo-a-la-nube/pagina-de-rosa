@@ -1,0 +1,35 @@
+/* LOS COLORES: cambia solo la palabra que está después de los dos puntos.
+   Prueba con: teal, tomato, purple, green, navy, crimson */
+:root {
+  --color-principal: crimson;
+  --color-de-fondo: seashell;
+}
+
+/* De aquí para abajo no hace falta cambiar nada */
+body {
+  margin: 0 auto;
+  padding: 24px;
+  max-width: 640px;
+  background: var(--color-de-fondo);
+  color: #33272a;
+  font-family: system-ui, sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+}
+h1 { margin: 16px 0 0; color: var(--color-principal); font-size: 44px; line-height: 1.1; }
+h2 { margin: 28px 0 0; color: var(--color-principal); font-size: 24px; }
+p { margin: 6px 0; }
+img { display: block; width: 100%; margin: 24px 0; border-radius: 24px; }
+button {
+  margin-top: 32px;
+  padding: 16px 32px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--color-principal);
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+#mensaje { min-height: 60px; font-size: 24px; font-weight: bold; }
